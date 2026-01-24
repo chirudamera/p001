@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  flex-direction: column;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.app {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px 40px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+.app h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+  font-size: 28px;
+  color: #333333;
+}
+
+.app p {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #444444;
+}
+.app p::first-line {
+  font-weight: 600;
+}
